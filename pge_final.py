@@ -1,7 +1,7 @@
 """PG&E financials 2016-2025
 """
 import os
-os.environ.setdefault("EDGAR_IDENTITY", "Research Script research@example.com")
+os.environ.setdefault("EDGAR_IDENTITY", "pge_financials")
 
 import pandas as pd
 from edgar import Company

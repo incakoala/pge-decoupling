@@ -1,0 +1,81 @@
+label,concept,standard_concept,2025-12-31,2024-12-31,2023-12-31,2022-12-31,2021-12-31,2020-12-31,2019-12-31,2018-12-31,preferred_sign
+Net income,us-gaap_ProfitLoss,ProfitLoss,2703000000.0,2512000000.0,2256000000.0,1814000000.0,-88000000.0,-1304000000.0,-7642000000.0,-6837000000.0,1
+"Depreciation, amortization, and decommissioning",pcg_DepreciationAmortizationDecommissioning,,4634000000.0,4189000000.0,3738000000.0,3856000000.0,3403000000.0,3468000000.0,3234000000.0,3036000000.0,1
+Bad debt expense,us-gaap_ProvisionForDoubtfulAccounts,ProvisionForDoubtfulAccountsCF,402000000.0,341000000.0,636000000.0,143000000.0,154000000.0,,,,1
+Allowance for equity funds used during construction,us-gaap_IncreaseDecreaseInAllowanceForEquityFundsUsedDuringConstruction,,-219000000.0,-184000000.0,-179000000.0,-184000000.0,-133000000.0,-140000000.0,-79000000.0,-129000000.0,-1
+"Deferred income taxes and tax credits, net",us-gaap_DeferredIncomeTaxesAndTaxCredits,DeferredIncomeTaxCF,1058000000.0,1098000000.0,-765000000.0,-452000000.0,1783000000.0,1097000000.0,-2948000000.0,-2532000000.0,1
+Wildfire Fund expense,pcg_EstimatedLitigationLiabilityExpense,,352000000.0,383000000.0,568000000.0,477000000.0,517000000.0,413000000.0,,,1
+Other,us-gaap_OtherOperatingActivitiesCashFlowStatement,NetCashFromOperatingActivities,-75000000.0,310000000.0,-116000000.0,517000000.0,248000000.0,399000000.0,207000000.0,332000000.0,1
+Accounts receivable,us-gaap_IncreaseDecreaseInAccountsAndNotesReceivable,ChangeInReceivables,-61000000.0,-1061000000.0,-369000000.0,-757000000.0,-589000000.0,-1182000000.0,-104000000.0,,-1
+Wildfire-related insurance receivable,us-gaap_IncreaseDecreaseInInsuranceSettlementsReceivable,,-167000000.0,318000000.0,358000000.0,453000000.0,-723000000.0,1564000000.0,35000000.0,-1698000000.0,-1
+Inventories,us-gaap_IncreaseDecreaseInInventories,,-0.0,45000000.0,-28000000.0,-246000000.0,-32000000.0,6000000.0,-80000000.0,-73000000.0,-1
+Accounts payable,us-gaap_IncreaseDecreaseInAccountsPayable,,176000000.0,30000000.0,-90000000.0,627000000.0,117000000.0,58000000.0,516000000.0,409000000.0,1
+Wildfire-related claims,pcg_IncreaseDecreaseToCatastrophesRelatedThirdPartyClaims,,-392000000.0,-506000000.0,-489000000.0,-810000000.0,472000000.0,-16525000000.0,-114000000.0,13665000000.0,1
+Other current assets and liabilities,us-gaap_IncreaseDecreaseInOtherCurrentAssetsAndLiabilitiesNet,,563000000.0,-231000000.0,397000000.0,17000000.0,244000000.0,-1079000000.0,77000000.0,-281000000.0,-1
+"Regulatory assets, liabilities, and balancing accounts, net",pcg_RegulatoryAssetsLiabilitiesAndBalancingAccountsNet,,173000000.0,1545000000.0,-429000000.0,-1131000000.0,-2266000000.0,-2451000000.0,-1417000000.0,-800000000.0,-1
+Contributions to Wildfire Fund,pcg_IncreaseDecreaseInContributions,,-193000000.0,-193000000.0,-193000000.0,-193000000.0,-193000000.0,-5200000000.0,,,-1
+Other noncurrent assets and liabilities,us-gaap_IncreaseDecreaseInOtherNoncurrentAssetsAndLiabilitiesNet,NetCashFromOperatingActivities,-238000000.0,-561000000.0,-548000000.0,-425000000.0,-579000000.0,-142000000.0,197000000.0,-151000000.0,-1
+Net cash provided by operating activities,us-gaap_NetCashProvidedByUsedInOperatingActivities,NetCashFromOperatingActivities,8716000000.0,8035000000.0,4747000000.0,3721000000.0,2262000000.0,-19130000000.0,4816000000.0,4752000000.0,1
+Capital expenditures,us-gaap_PaymentsToAcquirePropertyPlantAndEquipment,CapitalExpenses,-11787000000.0,-10369000000.0,-9714000000.0,-9584000000.0,-7689000000.0,-7690000000.0,-6313000000.0,-6514000000.0,-1
+Proceeds from sales and maturities of nuclear decommissioning trust investments,us-gaap_ProceedsFromDecommissioningFund,,1952000000.0,1980000000.0,2235000000.0,3316000000.0,1678000000.0,1518000000.0,956000000.0,1412000000.0,1
+Purchases of nuclear decommissioning trust investments,us-gaap_PaymentsToInvestInDecommissioningFund,,-1993000000.0,-2002000000.0,-2252000000.0,-3208000000.0,-1702000000.0,-1590000000.0,-1032000000.0,-1485000000.0,-1
+Proceeds from sales and maturities of customer credit trust investments,us-gaap_ProceedsFromCollectionOfRetainedInterestInSecuritizedReceivables,,435000000.0,398000000.0,556000000.0,250000000.0,,,,,1
+Purchases of customer credit investments,us-gaap_PaymentsToAcquireRetainedInterestInSecuritizedReceivables,,-742000000.0,-519000000.0,-0.0,-1022000000.0,,,,,-1
+Proceeds from self-insurance investments,us-gaap_ProceedsFromLifeInsurancePolicies,NetCashFromInvestingActivities,1181000000.0,,,,,,,,1
+Purchases of self-insurance investments,us-gaap_PaymentsToAcquireLifeInsurancePolicies,NetCashFromInvestingActivities,-1384000000.0,-898000000.0,,,,,,,-1
+Other,us-gaap_PaymentsForProceedsFromOtherInvestingActivities,NetCashFromInvestingActivities,22000000.0,35000000.0,13000000.0,34000000.0,59000000.0,14000000.0,11000000.0,23000000.0,-1
+Net cash used in investing activities,us-gaap_NetCashProvidedByUsedInInvestingActivities,NetCashFromInvestingActivities,-12316000000.0,-11375000000.0,-9162000000.0,-10214000000.0,-6905000000.0,-7748000000.0,-6378000000.0,-6564000000.0,1
+Borrowings under credit facilities,us-gaap_ProceedsFromLinesOfCredit,NetCashFromFinancingActivities,4790000000.0,6873000000.0,10675000000.0,10130000000.0,9730000000.0,8554000000.0,0.0,3960000000.0,1
+Repayments under credit facilities,us-gaap_RepaymentsOfLinesOfCredit,NetCashFromFinancingActivities,-1465000000.0,-10122000000.0,-10540000000.0,-9750000000.0,-9976000000.0,-3949000000.0,-0.0,-775000000.0,-1
+Borrowings under term loan,pcg_ProceedsFromLongTermLinesOfCreditTermLoan,,575000000.0,,,,,,,,1
+Repayments under term loan,us-gaap_RepaymentsOfLongTermLinesOfCredit,DebtRepayments,-0.0,-2600000000.0,,,,,,,-1
+"Short-term debt financing, net of issuance costs of $0, $1, and $0 at respective dates",us-gaap_ProceedsFromOtherShortTermDebt,DebtProceeds,0.0,999000000.0,0.0,0.0,300000000.0,1448000000.0,0.0,,1
+Short-term debt matured,us-gaap_RepaymentsOfOtherShortTermDebt,DebtRepayments,-1000000000.0,-0.0,-0.0,-300000000.0,-1450000000.0,-0.0,-0.0,,-1
+"Proceeds from issuance of long-term debt, net of premium, discount and issuance costs of $38, $5, and $67 at respective dates",us-gaap_ProceedsFromIssuanceOfOtherLongTermDebt,DebtProceeds,4962000000.0,4495000000.0,5483000000.0,,,,,,1
+Repayments of long-term debt,us-gaap_RepaymentsOfLongTermDebt,DebtRepayments,-3876000000.0,-800000000.0,-3075000000.0,-5968000000.0,-87000000.0,-764000000.0,-0.0,-795000000.0,-1
+"Proceeds from issuance of AB 1054 recovery bonds, net of financing fees of $0, $10 and $0 at respective dates",pcg_ProceedsFromIssuanceOfRecoveryBonds,,0.0,1409000000.0,0.0,8436000000.0,,,,,1
+Repayments of recovery bonds,pcg_RepaymentsOfRecoveryBonds,,-223000000.0,-175000000.0,-168000000.0,-51000000.0,,,,,-1
+Proceeds from DWR loan,pcg_ProceedsFromIssuanceOfLoan,,0.0,980000000.0,0.0,312000000.0,,,,,1
+"Proceeds from issuance of convertible notes, net of discount and issuance costs of $0, $0, and $27 at respective dates",us-gaap_ProceedsFromConvertibleDebt,DebtProceeds,0.0,0.0,2123000000.0,,,,,,1
+Common stock issued,us-gaap_ProceedsFromIssuanceOfCommonStock,EquityExpenseIncome(BuybackIssued),0.0,1128000000.0,,,,,,200000000.0,1
+Mandatory convertible preferred stock issued,us-gaap_ProceedsFromIssuanceOfConvertiblePreferredStock,StockIssuanceProceeds,0.0,1579000000.0,,,,,,,1
+Mandatory convertible preferred stock dividends paid,us-gaap_PaymentsOfDividendsCommonStock,NetCashFromFinancingActivities,-220000000.0,-86000000.0,,,,,-0.0,-0.0,-1
+Preferred stock dividends paid,us-gaap_PaymentsOfDividendsPreferredStockAndPreferenceStock,NetCashFromFinancingActivities,-97000000.0,,,,,,-0.0,-0.0,-1
+Other,us-gaap_ProceedsFromPaymentsForOtherFinancingActivities,NetCashFromFinancingActivities,-87000000.0,-59000000.0,-17000000.0,53000000.0,-29000000.0,-40000000.0,-8000000.0,-20000000.0,1
+Net cash provided by financing activities,us-gaap_NetCashProvidedByUsedInFinancingActivities,NetCashFromFinancingActivities,3359000000.0,3621000000.0,4400000000.0,7133000000.0,4323000000.0,25928000000.0,1464000000.0,3031000000.0,1
+"Net change in cash, cash equivalents, restricted cash, and restricted cash equivalents",us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,NetChangeInCash,-241000000.0,281000000.0,-15000000.0,640000000.0,-320000000.0,-950000000.0,,,1
+"Interest, net of amounts capitalized",us-gaap_InterestPaidNet,InterestExpense,-2665000000.0,-2421000000.0,-2286000000.0,-1607000000.0,-1404000000.0,-1563000000.0,-10000000.0,-786000000.0,-1
+Common stock issued in satisfaction of liabilities,us-gaap_StockIssued1,NetCashFromFinancingActivities,,,,0.0,0.0,8276000000.0,0.0,0.0,1
+Income taxes receivable/payable,us-gaap_IncreaseDecreaseInIncomeTaxesReceivable,ChangeInReceivables,,,,,-0.0,-0.0,23000000.0,-23000000.0,-1
+"Income taxes, net",us-gaap_IncomeTaxesPaidNet,IncomeTaxes,,,-0.0,-0.0,-99000000.0,-0.0,-0.0,49000000.0,-1
+Equity Units issued,us-gaap_ProceedsFromIssuanceOrSaleOfEquity,,,,,0.0,0.0,1304000000.0,,,1
+"Proceeds from issuance of long-term debt, net of premium, discount and issuance costs of $29, $33, and $178 at respective dates",us-gaap_ProceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet,,,,,4271000000.0,5474000000.0,13497000000.0,0.0,793000000.0,1
+Debtor-in-possession credit facility debt issuance costs,pcg_PaymentsForDebtorInPossessionFacilityFinancingCosts,,,,,-0.0,-0.0,-6000000.0,-113000000.0,,-1
+Exchanged debt financing fees,pcg_PaymentForExchangedDebtFinancingFees,,,,,-0.0,-0.0,-103000000.0,,,-1
+Bridge facility financing fees,pcg_PaymentForBridgeFacilityFinancingFees,,,,,-0.0,-0.0,-73000000.0,,,-1
+Common stock issued,pcg_ProceedsFromCommonStockIssued,,,,,0.0,0.0,7582000000.0,,,1
+Capital expenditures financed through accounts payable,us-gaap_CapitalExpendituresIncurredButNotYetPaid,CapitalExpenses,1859000000.0,1144000000.0,1105000000.0,1174000000.0,1311000000.0,515000000.0,826000000.0,368000000.0,1
+Operating lease liabilities arising from obtaining ROU assets,us-gaap_RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability,NetCashFromOperatingActivities,0.0,6000000.0,269000000.0,529000000.0,100000000.0,13000000.0,2816000000.0,,1
+Financing lease liabilities arising from obtaining ROU assets,us-gaap_RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability,NetCashFromOperatingActivities,0.0,43000000.0,52000000.0,,,,,,1
+Reclassification of operating lease liabilities to financing lease liabilities,pcg_ReclassificationOfOperatingLeaseLiabilityToFinancingLeaseLiability,,0.0,0.0,913000000.0,,,,,,1
+DWR loan forgiveness and performance-based disbursements,pcg_NoncashLoanForgivenessPerformanceBasedDisbursementEarned,,148000000.0,192000000.0,214000000.0,,,,,,1
+Changes to PG&E Corporation common stock and treasury stock in connection with the share exchange with the Fire Victim Trust,pcg_AdjustmentsToTreasuryStockAcquiredNoncash,,0.0,0.0,-2517000000.0,-2337000000.0,,,,,1
+Capital expenditures financed through current assets and non-current liabilities,pcg_CapitalExpendituresFinancedThroughCurrentAssetsAndNonCurrentAssets,,592000000.0,,,,,,,,1
+Proceeds from sale of SFGO,us-gaap_ProceedsFromSaleOfPropertyPlantAndEquipment,ProceedsFromSaleOfPPE,,,0.0,0.0,749000000.0,,,,1
+"Proceeds from sale of future revenue from transmission tower license sales, net of fees",pcg_ProceedsFromSaleOfFutureRevenueFromTransmissionTowerLicenseSalesNetOfFees,,,,0.0,0.0,370000000.0,,,,1
+Borrowings under term loan credit facilities,us-gaap_ProceedsFromLongTermLinesOfCredit,DebtProceeds,,0.0,,,,,,,1
+Proceeds from debtor-in-possession credit facility,pcg_ProceedsFromDebtorinPossessionFinancing,,,,2100000000.0,0.0,0.0,500000000.0,1850000000.0,,1
+Repayments of debtor-in-possession credit facility,pcg_RepaymentsOfDebtorinPossessionFinancing,,,,-2181000000.0,-0.0,-0.0,-2000000000.0,-350000000.0,,-1
+Credit facilities financing fees,pcg_PaymentForCreditFacilityFinancingFees,,,,-0.0,-0.0,-9000000.0,-22000000.0,,,-1
+Proceeds from intercompany note to PG&E Corporation,pcg_ProceedsFromRepaymentsOfIntercompanyNote,,,0.0,0.0,,,,,,1
+Increase to PG&E Corporation common stock and treasury stock in connection with the Share Exchange and Tax Matters Agreement,pcg_TreasuryStockAcquiredNoncash,,,,,,4854000000.0,,,,1
+Common stock equity infusion from PG&E Corporation used to satisfy liabilities,pcg_StockIssuedFromParentToSatisfyLiabilities,,,,,,,6750000000.0,,,1
+Accounts receivable,us-gaap_IncreaseDecreaseInReceivables,ChangeInReceivables,,,,,,,-132000000.0,-121000000.0,-1
+Equity contribution from PG&E Corporation,us-gaap_ProceedsFromContributionsFromParent,NetCashFromFinancingActivities,,,,,,12986000000.0,0.0,45000000.0,1
+"Net repayments of commercial paper, net of discount",us-gaap_ProceedsFromRepaymentsOfCommercialPaper,,,,,,,0.0,0.0,-182000000.0,1
+"Net change in cash, cash equivalents, and restricted cash",us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseExcludingExchangeRateEffect,NetChangeInCash,,,,,,,-98000000.0,1219000000.0,1
+Short-term debt financing,us-gaap_ProceedsFromShortTermDebt,DebtProceeds,,,,,,,,600000000.0,1
+Short-term debt matured,us-gaap_RepaymentsOfShortTermDebt,DebtRepayments,,,,,,,,-750000000.0,-1
+Disallowed capital expenditures,us-gaap_PublicUtilitiesPropertyPlantAndEquipmentAmountOfIndirectDisallowanceOfCostsOfRecentlyCompletedPlants,,,0.0,0.0,15000000.0,0.0,17000000.0,581000000.0,-45000000.0,1
+"Reorganization items, net",pcg_ReorganizationItemsNoncash,,,,0.0,0.0,-73000000.0,1458000000.0,108000000.0,,1
+Liabilities subject to compromise,pcg_IncreaseDecreaseInLiabilitiesSubjectToCompromise,,,,,0.0,0.0,413000000.0,12222000000.0,,1

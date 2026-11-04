@@ -1,0 +1,74 @@
+label,concept,standard_concept,2025-12-31,2024-12-31,2023-12-31,2022-12-31,2021-12-31,2020-12-31,2019-12-31,2018-12-31,2017-12-31,2016-12-31,preferred_sign
+Cash and cash equivalents,us-gaap_CashAndCashEquivalentsAtCarryingValue,CashAndMarketableSecurities,713000000.0,940000000.0,635000000.0,734000000.0,291000000.0,484000000.0,1570000000.0,1668000000.0,449000000.0,177000000.0,1.0
+"Net property, plant, and equipment",us-gaap_PropertyPlantAndEquipmentNet,PlantPropertyEquipmentNet,,,,,,66136000000.0,61635000000.0,58557000000.0,53789000000.0,50581000000.0,1.0
+"Property, Plant, and Equipment",us-gaap_PropertyPlantAndEquipmentGross,GrossPropertyPlantEquipment,128989000000.0,,,,,93894000000.0,88090000000.0,83272000000.0,77248000000.0,72595000000.0,1.0
+"Total property, plant, and equipment",us-gaap_PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization,PlantPropertyEquipmentNet,133618000000.0,123534000000.0,115414000000.0,107154000000.0,98960000000.0,,,,,,1.0
+"Net property, plant, and equipment",us-gaap_PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,PlantPropertyEquipmentNet,96348000000.0,88229000000.0,82321000000.0,76208000000.0,69826000000.0,,,,,,1.0
+Nuclear decommissioning trusts,us-gaap_DecommissioningFundInvestments,OtherNonOperatingNonCurrentAssets,4230000000.0,3833000000.0,3574000000.0,3297000000.0,3798000000.0,3538000000.0,3173000000.0,2730000000.0,2863000000.0,2606000000.0,1.0
+Income taxes receivable,us-gaap_IncomeTaxesReceivableNoncurrent,DeferredTaxNoncurrentAssets,,1000000.0,24000000.0,9000000.0,9000000.0,67000000.0,67000000.0,69000000.0,65000000.0,70000000.0,1.0
+Trade creditors,us-gaap_AccountsPayableCurrent,TradePayables,,,,,,,,1975000000.0,1646000000.0,1495000000.0,1.0
+Income taxes receivable,us-gaap_IncomeTaxesReceivable,IncomeTaxReceivable,,,,,,,0.0,23000000.0,0.0,160000000.0,1.0
+Total noncurrent liabilities,us-gaap_LiabilitiesNoncurrent,NonCurrentLiabilitiesTotal,92519000000.0,86929000000.0,83092000000.0,79781000000.0,64677000000.0,63022000000.0,21631000000.0,22397000000.0,41411000000.0,42842000000.0,1.0
+Asset retirement obligations,us-gaap_AssetRetirementObligationsNoncurrent,AssetRetirementObligations,5439000000.0,5444000000.0,5512000000.0,5912000000.0,5298000000.0,6412000000.0,5854000000.0,5994000000.0,4899000000.0,4684000000.0,1.0
+Operating lease liabilities,us-gaap_OperatingLeaseLiabilityNoncurrent,OperatingLeaseNonCurrentDebtEquivalent,360000000.0,439000000.0,518000000.0,1243000000.0,810000000.0,1208000000.0,1730000000.0,,,,1.0
+Financing lease liabilities,us-gaap_FinanceLeaseLiabilityNoncurrent,LongTermDebt,2000000.0,4000000.0,554000000.0,,,,,,,,1.0
+Other,us-gaap_OtherLiabilitiesNoncurrent,OtherNonOperatingNonCurrentLiabilities,4459000000.0,4166000000.0,3633000000.0,4291000000.0,4308000000.0,3848000000.0,2573000000.0,2464000000.0,2130000000.0,2279000000.0,1.0
+Long-term debt (includes $11.7 billion and $10.1 billion related to VIEs at respective dates),us-gaap_LongTermDebtNoncurrent,LongTermDebt,57387000000.0,53569000000.0,50975000000.0,47742000000.0,38225000000.0,37288000000.0,,0.0,17753000000.0,16220000000.0,1.0
+Pension and other postretirement benefits,us-gaap_PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent,PensionObligations,549000000.0,808000000.0,476000000.0,231000000.0,860000000.0,2444000000.0,1884000000.0,2119000000.0,2128000000.0,2641000000.0,1.0
+Deferred income taxes,us-gaap_DeferredIncomeTaxLiabilitiesNet,DeferredTaxNonCurrentLiabilities,4135000000.0,3082000000.0,1980000000.0,2732000000.0,3177000000.0,1398000000.0,320000000.0,3281000000.0,,,1.0
+Regulatory liabilities,us-gaap_RegulatoryLiabilityNoncurrent,DefiniteLivedOperatingProvisions(DecommissioningEtc),20188000000.0,19417000000.0,19444000000.0,17630000000.0,11999000000.0,10424000000.0,9270000000.0,8539000000.0,8679000000.0,6805000000.0,1.0
+Total current assets,us-gaap_AssetsCurrent,CurrentAssetsTotal,15830000000.0,17216000000.0,14383000000.0,12815000000.0,11077000000.0,9602000000.0,10165000000.0,9195000000.0,6281000000.0,6164000000.0,1.0
+Restricted cash and restricted cash equivalents (includes $225 million and $263 million related to VIEs at respective dates),us-gaap_RestrictedCashAndCashEquivalents,OtherOperatingCurrentAssets,259000000.0,273000000.0,,,,,,,,,1.0
+Total other noncurrent assets,us-gaap_RegulatedEntityOtherAssetsNoncurrent,OtherNonOperatingNonCurrentAssets,29433000000.0,28215000000.0,28994000000.0,29621000000.0,22424000000.0,22118000000.0,13396000000.0,9243000000.0,7942000000.0,11853000000.0,1.0
+Regulatory assets,us-gaap_RegulatoryAssetsNoncurrent,RegulatedAssets,15981000000.0,15561000000.0,17189000000.0,16443000000.0,9207000000.0,8978000000.0,6066000000.0,4964000000.0,3793000000.0,7951000000.0,1.0
+Customer credit trust,pcg_CustomerCreditTrust,,804000000.0,377000000.0,233000000.0,745000000.0,,,,,,,1.0
+Operating lease ROU asset,us-gaap_OperatingLeaseRightOfUseAsset,OperatingLeaseRightOfUseAsset,450000000.0,524000000.0,598000000.0,1311000000.0,1234000000.0,1741000000.0,2286000000.0,,,,1.0
+Wildfire Fund asset,pcg_LitigationAssetNoncurrent,,3728000000.0,4070000000.0,4297000000.0,4847000000.0,5313000000.0,5816000000.0,,,,,1.0
+"Other (includes noncurrent accounts receivable of $67 million and $82 related to VIEs, net of noncurrent allowance for doubtful accounts of $15 million and $18 at respective dates)",us-gaap_OtherAssetsNoncurrent,OtherNonOperatingNonCurrentAssets,4240000000.0,3849000000.0,3079000000.0,2969000000.0,2863000000.0,1978000000.0,1804000000.0,1480000000.0,1221000000.0,1226000000.0,1.0
+TOTAL ASSETS,us-gaap_Assets,Assets,141611000000.0,133660000000.0,125698000000.0,118644000000.0,103327000000.0,97856000000.0,85196000000.0,76995000000.0,68012000000.0,68598000000.0,1.0
+"Customers (net of allowance for doubtful accounts of $408 million and $418 million at respective dates) (includes $1.9 billion related to VIEs, net of allowance for doubtful accounts of $408 million and $418 million at respective dates)",us-gaap_AccountsReceivableNetCurrent,TradeReceivables,2267000000.0,2220000000.0,2048000000.0,2645000000.0,2345000000.0,1883000000.0,1287000000.0,1148000000.0,1243000000.0,1252000000.0,1.0
+Accrued unbilled revenue (includes $1.3 billion related to VIEs at respective dates),pcg_AccruedUnbilledRevenueEnergy,,1463000000.0,1487000000.0,1254000000.0,1304000000.0,1207000000.0,1083000000.0,969000000.0,1000000000.0,946000000.0,1098000000.0,1.0
+Regulatory balancing accounts,pcg_RegulatoryBalancingAccountsAssets,,6300000000.0,7227000000.0,5660000000.0,3264000000.0,2999000000.0,2001000000.0,2114000000.0,1435000000.0,1222000000.0,1500000000.0,1.0
+Regulatory assets,us-gaap_RegulatoryAssetsCurrent,OtherNonOperatingCurrentAssets,305000000.0,234000000.0,300000000.0,296000000.0,496000000.0,410000000.0,315000000.0,233000000.0,615000000.0,423000000.0,1.0
+Gas stored underground and fuel oil,us-gaap_InventoryNet,Inventories,75000000.0,52000000.0,65000000.0,91000000.0,44000000.0,95000000.0,97000000.0,111000000.0,115000000.0,117000000.0,1.0
+Materials and supplies,us-gaap_InventoryRawMaterialsAndSupplies,Inventories,745000000.0,768000000.0,805000000.0,751000000.0,552000000.0,533000000.0,550000000.0,443000000.0,366000000.0,346000000.0,1.0
+Wildfire Fund asset,pcg_LitigationAssetCurrent,,297000000.0,301000000.0,450000000.0,460000000.0,461000000.0,464000000.0,,,,,1.0
+Wildfire self-insurance asset,pcg_SelfInsuranceAssetCurrent,,1043000000.0,905000000.0,,,,,,,,,1.0
+Other,us-gaap_OtherAssetsCurrent,OtherNonOperatingCurrentAssets,644000000.0,999000000.0,1375000000.0,1433000000.0,882000000.0,1334000000.0,646000000.0,448000000.0,464000000.0,283000000.0,1.0
+Construction work in progress,us-gaap_ConstructionInProgressGross,PlantPropertyEquipmentNet,4627000000.0,4458000000.0,4452000000.0,4137000000.0,3479000000.0,2757000000.0,2675000000.0,2564000000.0,2471000000.0,2184000000.0,1.0
+Financing lease ROU asset and other,us-gaap_FinanceLeaseRightOfUseAssetBeforeAccumulatedAmortization,PlantPropertyEquipmentNet,2000000.0,814000000.0,787000000.0,,,,,,,,1.0
+Accumulated depreciation,us-gaap_PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization,PlantPropertyEquipmentNet,-37270000000.0,-35305000000.0,-33093000000.0,-30946000000.0,-29134000000.0,,,,,,-1.0
+Trade creditors,us-gaap_AccountsPayableTradeCurrent,TradePayables,3353000000.0,2748000000.0,2309000000.0,2888000000.0,2855000000.0,2402000000.0,1954000000.0,,,,1.0
+Regulatory balancing accounts,pcg_RegulatoryBalancingAccountsLiabilities,,3119000000.0,3169000000.0,1669000000.0,1658000000.0,1121000000.0,1245000000.0,1797000000.0,1076000000.0,1120000000.0,645000000.0,1.0
+Other,us-gaap_AccountsPayableOtherCurrent,TradePayables,929000000.0,748000000.0,851000000.0,778000000.0,679000000.0,580000000.0,566000000.0,464000000.0,517000000.0,433000000.0,1.0
+Operating lease liabilities,us-gaap_OperatingLeaseLiabilityCurrent,OperatingLeaseCurrentDebtEquivalent,90000000.0,85000000.0,80000000.0,231000000.0,468000000.0,533000000.0,556000000.0,,,,1.0
+Financing lease liabilities,us-gaap_FinanceLeaseLiabilityCurrent,ShortTermDebt,0.0,577000000.0,259000000.0,,,,,,,,1.0
+Wildfire-related claims,pcg_WildfireRelatedClaims,,524000000.0,916000000.0,1422000000.0,1912000000.0,2722000000.0,2250000000.0,0.0,,,,1.0
+Other,us-gaap_OtherLiabilitiesCurrent,OtherNonOperatingCurrentLiabilities,4025000000.0,3658000000.0,4698000000.0,3372000000.0,2436000000.0,2256000000.0,1254000000.0,1512000000.0,2010000000.0,2323000000.0,1.0
+Accumulated depreciation,us-gaap_AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment,AccumulatedDepreciation,,,,,,-27758000000.0,-26455000000.0,-24715000000.0,-23459000000.0,-22014000000.0,-1.0
+Interest payable (includes $72 million and $91 million related to VIEs at respective dates),us-gaap_InterestPayableCurrent,OtherNonOperatingCurrentLiabilities,764000000.0,760000000.0,679000000.0,626000000.0,481000000.0,498000000.0,4000000.0,228000000.0,217000000.0,216000000.0,1.0
+Deferred income taxes,us-gaap_DeferredTaxLiabilitiesNoncurrent,DeferredTaxNonCurrentLiabilities,,,,,,,,,5822000000.0,10213000000.0,
+Wildfire-related claims,us-gaap_AccruedEnvironmentalLossContingenciesCurrent,OtherNonOperatingCurrentLiabilities,,,,,,,,14226000000.0,,,1.0
+"Common stock, no par value, authorized 3,600,000,000 and 3,600,000,000 shares at respective dates; 2,197,942,874 and 2,193,573,536 shares outstanding at respective dates",us-gaap_CommonStockValue,CommonEquity,31636000000.0,31555000000.0,30374000000.0,32887000000.0,35129000000.0,30224000000.0,13038000000.0,12910000000.0,12632000000.0,12198000000.0,1.0
+Short-term borrowings,us-gaap_ShortTermBorrowings,ShortTermDebt,2675000000.0,1523000000.0,3971000000.0,2055000000.0,2184000000.0,3547000000.0,0.0,3435000000.0,931000000.0,1516000000.0,1.0
+Total current liabilities,us-gaap_LiabilitiesCurrent,CurrentLiabilitiesTotal,16300000000.0,16330000000.0,17314000000.0,15788000000.0,17427000000.0,13581000000.0,7631000000.0,41695000000.0,7129000000.0,7564000000.0,1.0
+"Long-term debt, classified as current (includes $221 million and $222 million related to VIEs at respective dates)",us-gaap_LongTermDebtCurrent,CurrentPortionOfLongTermDebt,821000000.0,2146000000.0,1376000000.0,2268000000.0,4481000000.0,28000000.0,0.0,18559000000.0,445000000.0,700000000.0,1.0
+Mandatory convertible preferred stock,us-gaap_PreferredStockValue,PreferredStock,1579000000.0,1579000000.0,,,,258000000.0,258000000.0,258000000.0,258000000.0,258000000.0,1.0
+Noncontrolling Interest - Preferred Stock of Subsidiary,us-gaap_MinorityInterest,MinorityInterestBalance,252000000.0,252000000.0,252000000.0,252000000.0,252000000.0,252000000.0,252000000.0,252000000.0,252000000.0,252000000.0,1.0
+Reinvested earnings,us-gaap_RetainedEarningsAccumulatedDeficit,RetainedEarnings,-650000000.0,-2966000000.0,-5321000000.0,-7542000000.0,-9284000000.0,-9196000000.0,-7892000000.0,-250000000.0,6596000000.0,5751000000.0,1.0
+Accumulated other comprehensive loss,us-gaap_AccumulatedOtherComprehensiveIncomeLossNetOfTax,AccumulatedOtherComprehensiveIncome,-25000000.0,-19000000.0,-13000000.0,-5000000.0,-20000000.0,-27000000.0,-10000000.0,-9000000.0,-8000000.0,-9000000.0,1.0
+Total shareholders’ equity,us-gaap_StockholdersEquity,AllEquityBalance,32540000000.0,30149000000.0,25040000000.0,22823000000.0,20971000000.0,21001000000.0,5136000000.0,12651000000.0,19220000000.0,17940000000.0,1.0
+Total equity,us-gaap_StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,AllEquityBalanceIncludingMinorityInterest,32792000000.0,30401000000.0,25292000000.0,23075000000.0,21223000000.0,21253000000.0,5388000000.0,12903000000.0,19472000000.0,18192000000.0,1.0
+Contingencies and Commitments (Notes 14 and 15),us-gaap_CommitmentsAndContingencies,,,,,,,,,,,,1.0
+TOTAL LIABILITIES AND EQUITY,us-gaap_LiabilitiesAndStockholdersEquity,LiabilitiesAndEquity,141611000000.0,133660000000.0,125698000000.0,118644000000.0,103327000000.0,97856000000.0,85196000000.0,76995000000.0,68012000000.0,68598000000.0,1.0
+Electric,pcg_ElectricPropertyPlantAndEquipment,,,86639000000.0,80345000000.0,74772000000.0,69482000000.0,66982000000.0,62707000000.0,59150000000.0,55133000000.0,52556000000.0,1.0
+Gas,pcg_GasPropertyPlantAndEquipment,,,31623000000.0,29830000000.0,28226000000.0,25979000000.0,24135000000.0,22688000000.0,21556000000.0,19641000000.0,17853000000.0,1.0
+Restricted cash (includes $282 million and $201 million related to VIEs at respective dates),us-gaap_RestrictedCash,RestrictedCashCurrent,,,297000000.0,213000000.0,16000000.0,143000000.0,,,,7000000.0,1.0
+Other,us-gaap_OtherReceivables,OtherNonOperatingCurrentAssets,1719000000.0,1810000000.0,1494000000.0,1624000000.0,1784000000.0,1172000000.0,2617000000.0,2686000000.0,861000000.0,801000000.0,1.0
+Financing lease and other,us-gaap_PropertyPlantAndEquipmentOther,PlantPropertyEquipmentNet,,,,19000000.0,20000000.0,20000000.0,20000000.0,2000000.0,3000000.0,2000000.0,1.0
+"Debtor-in-possession financing, classified as current",us-gaap_DebtorInPossessionFinancingBorrowingsOutstanding,,,,,,,0.0,1500000000.0,,,,1.0
+"Treasury stock, at cost; 0 and 247,743,590 shares at respective dates",us-gaap_TreasuryStockCommonValue,,,,-0.0,-2517000000.0,,,,,,,-1.0
+"Treasury Stock, at cost; 477,743,590 and 0 shares at respective dates",us-gaap_TreasuryStockValue,TreasuryShares,,,,,-4854000000.0,,,,,,-1.0
+Liabilities Subject to Compromise,us-gaap_LiabilitiesSubjectToCompromise,OtherNonOperatingNonCurrentLiabilities,,,,,,0.0,50546000000.0,,,,1.0
+Additional paid-in capital,us-gaap_AdditionalPaidInCapital,AdditionalPaidInCapital,,,,,,28286000000.0,8550000000.0,8550000000.0,8505000000.0,8050000000.0,1.0
+Disputed claims and customer refunds,pcg_DisputedClaimsAndCustomerRefunds,,,,,,0.0,242000000.0,0.0,220000000.0,243000000.0,236000000.0,1.0
